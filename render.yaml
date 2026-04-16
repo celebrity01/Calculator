@@ -1,0 +1,6 @@
+services:
+  - type: static
+    name: static-calculator
+    env: static
+    buildCommand: ""
+    publishPath: "."
