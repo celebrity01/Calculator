@@ -9,9 +9,22 @@ A simple, lightweight static web calculator built with HTML, CSS, and JavaScript
 - Floating-point accuracy.
 - Responsive design.
 
-## How to Deploy to Render
+## Deployment
 
-Render is a great platform for hosting static sites for free. Follow these steps to deploy this calculator:
+### How to Deploy to GitHub Pages
+
+This project is configured to be automatically deployed to GitHub Pages using GitHub Actions.
+
+1.  **Push to GitHub**: Push this code to a repository on GitHub.
+2.  **Enable GitHub Pages**:
+    - Go to your repository settings on GitHub.
+    - Click on **Pages** in the sidebar.
+    - Under **Build and deployment** > **Source**, select **GitHub Actions**.
+3.  **Deploy**: The workflow in `.github/workflows/deploy.yml` will automatically trigger whenever you push to the `main` branch.
+
+### How to Deploy to Render
+
+Render is another great platform for hosting static sites for free. Follow these steps:
 
 1.  **Push to GitHub/GitLab/Bitbucket**: Ensure this code is in a repository on one of these platforms.
 2.  **Create a New Static Site on Render**:
